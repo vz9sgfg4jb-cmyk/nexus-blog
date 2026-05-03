@@ -4,54 +4,79 @@
 // ==========================================
 const blogPosts = [
     {
-        id: 1,
-        type: 'finance',
-        title: "Quantum Computing & Market Volatility",
-        date: "2024.01.15",
-        excerpt: "How quantum decryption may reshape HFT algorithms within the next decade.",
-        content: `
-            <p>The intersection of quantum computing and financial markets is no longer theoretical. As processing power increases exponentially, traditional encryption methods securing transactions are at risk.</p>
-            <h2>The Algorithmic Shift</h2>
-            <p>High-frequency trading firms are already positioning for post-quantum cryptography. This will likely create extreme volatility as legacy systems are patched.</p>
-            <p>Investors should monitor companies specializing in quantum-resistant security protocols.</p>
-        `
-    },
-    {
         id: 2,
         type: 'geopolitics',
-        title: "The Arctic Trade Route Expansion",
-        date: "2024.01.10",
-        excerpt: "Melting ice caps open new shipping lanes, altering global supply chain dynamics.",
+        title: "Whoever Controls the Flow of Energy Controls the Future of Nations",
+        date: "2025.05.03",
+        excerpt: "The Strait of Hormuz isn't just a chokepoint — it's the kill button. And Iran has strategically got its finger on it.",
         content: `
-            <p>The Northern Sea Route is becoming increasingly viable for commercial shipping, reducing transit time between Asia and Europe by up to 40%.</p>
-            <h2>Strategic Implications</h2>
-            <p>Nations with Arctic coastlines are rapidly militarizing the region. This creates a new frontier for international tension and resource competition.</p>
+            <p><em>"Whoever controls the flow of energy controls the future of the nations." — Anhad Singh</em></p>
+
+            <p>The Strait of Hormuz has become a household name. But why is it so important? Why does Iran control it? What is its relation to global markets, world economies and energy resources? The simple answer is that it's a global chokepoint that Iran has taken control over. But after deeper research, it is not just a chokepoint — it's the kill button, and Iran has strategically got its index finger on it.</p>
+
+            <p>One-fifth of the world's oil passes through the Strait of Hormuz. Along with that, China signed a 25-year agreement in 2021 to invest $400 billion in Iran's economy in exchange for a steady and heavily discounted supply of Iranian oil — with a guaranteed minimum discount of 12%, plus an additional 6-8% for risk.</p>
+
+            <h2>The Provocation That Changed Everything</h2>
+            <p>This didn't happen in a vacuum. Trump's administration, along with Netanyahu and Israel, had been escalating tensions with Iran for years. When Trump withdrew from the Iran nuclear deal in 2018, he imposed "maximum pressure" sanctions. This wasn't just diplomacy — it was economic warfare. Israel launched strikes and conducted covert operations against Iranian nuclear facilities. These were deliberate provocations designed to destabilize Iran.</p>
+            <p>But instead of backing down, Iran made a calculated strategic move. They realized the Western world was trying to suffocate their economy. So they turned to China. They deepened their alliance and locked in that 25-year deal. Iran understood that if they couldn't compete in the Western-dominated global economy, they would become indispensable to the rising power of the East. China needed oil. Iran had oil. And most importantly, Iran controlled the Strait of Hormuz.</p>
+            <p>This was Iran's answer to Trump and Netanyahu's aggression: "You want to play economic warfare? Fine. But remember — 20% of the world's oil comes through my waters."</p>
+
+            <h2>Who Actually Owns the Strait of Hormuz?</h2>
+            <p>Here's where most people get it wrong. Iran doesn't actually own the Strait of Hormuz outright. According to international maritime law — specifically UNCLOS — every country can claim territorial waters extending 12 nautical miles from its coastline. The Strait is about 33 nautical miles wide at its narrowest point, meaning both Iran and Oman have territorial waters within it.</p>
+            <p>But here's the catch. The waters on Oman's side are unstable with terrible turbulence that does not allow ships to pass. Iran sits on the southern shore where the waters are calm, controls the islands within it, and has military capabilities that reach into international waters. So while international law says the strait is open for passage, Iran — through its geographic position and military presence — has effective control over what flows through.</p>
+            <p>Think of it like this: you don't own the street in front of your house, but if you're standing in the middle of it with the power to stop traffic, you effectively control it. Iran has understood this perfectly.</p>
+
+            <h2>The Petrodollar and Its Declining Power</h2>
+            <p>For decades, the United States maintained its global dominance through a simple but brilliant mechanism: oil is traded in US dollars. Every oil transaction in the world happens in dollars. This meant every country needed dollars to buy oil, needed to keep dollars in reserves, and was essentially dependent on the US dollar to function economically.</p>
+            <p>This gave America enormous power — to print money, run massive deficits, and sanction countries at will. It was the backbone of American economic dominance.</p>
+            <p>But this system is crumbling. When China and Iran trade oil now, they're increasingly doing it in Chinese yuan. This means China doesn't need dollars to buy Iranian oil. Iran can access revenue without going through the dollar system. It's a direct challenge to American economic hegemony. Russia and China are doing the same. India is exploring it. Even Saudi Arabia is looking at trading in yuan. The petrodollar is weakening, and with it, American economic power is slipping away.</p>
+
+            <h2>The Two Million Dollar Toll</h2>
+            <p>Iran proposed a toll system — a fee that every ship passing through the Strait of Hormuz would have to pay. Two million dollars per vessel. Given that thousands of ships pass through every year, this would generate billions in revenue for Iran.</p>
+            <p>Trump blocked it. He couldn't allow it. Because if Iran successfully implemented a toll on the Strait of Hormuz, it would be a public admission that Iran controls the strait. It would shatter the myth of American power and freedom of navigation. It would show the world that even the United States couldn't stop Iran from doing what it wanted in its own region.</p>
+            <p>This is economic warfare in its purest form. Trump and the West were trying to suffocate Iran's economy through sanctions. Iran was leveraging its geographic position to extract wealth from global commerce. Neither side was backing down. When the US Navy later allowed Chinese ships to pass through, it showed the world that the US is no longer the superpower it claims to be.</p>
+
+            <h2>The Bigger Picture</h2>
+            <p>What we're witnessing with the Strait of Hormuz isn't just a regional conflict. It's a larger shift in global geopolitics. The unipolar American world order is declining. The petrodollar is weakening. China is rising. And Iran, despite being sanctioned and isolated, has managed to position itself as a critical player in this new world order.</p>
+            <p>Iran didn't start this conflict. Trump and Netanyahu did, with their aggressive policies and military provocations. But Iran responded intelligently. They didn't try to compete with America on America's terms — they moved to a different playing field entirely, aligning with China, trading in yuan, and leveraging their control of the Strait of Hormuz.</p>
+            <p>The Strait of Hormuz has become the epicentre of economic warfare because energy is power, and whoever controls energy controls the future of nations. Iran has its finger on the kill button, and the world is beginning to realize there is very little anyone can do about it.</p>
+            <p><strong>The age of American energy dominance is over. Welcome to the multipolar world.</strong></p>
         `
     },
     {
-        id: 3,
-        type: 'finance',
-        title: "Central Bank Digital Currencies",
-        date: "2024.01.05",
-        excerpt: "Analyzing CBDC rollout and its impact on commercial banking liquidity.",
-        content: `
-            <p>CBDCs represent the biggest shift in monetary policy since the end of the gold standard. They allow for programmable money and direct transmission of policy.</p>
-            <h2>Liquidity Risks</h2>
-            <p>In times of crisis, CBDCs could facilitate instant bank runs as users move funds to the central bank digitally. Commercial banks must adapt their liquidity models.</p>
-        `
-    },
-    {
-        id: 4,
+        id: 1,
         type: 'geopolitics',
-        title: "Taiwan Strait: Shifting Calculus",
-        date: "2024.01.02",
-        excerpt: "How U.S. chip export controls are reshaping Beijing's military modernization timelines.",
+        title: "The Petrodollar is Dying. Nobody is Announcing it.",
+        date: "2025.05.03",
+        excerpt: "In 1974, the US and Saudi Arabia made a quiet deal that made the dollar the world's currency. That deal has now expired. Here's what it means.",
         content: `
-            <p>Semiconductor export restrictions have forced Beijing to accelerate domestic chip development, but capability gaps remain significant for advanced military systems.</p>
-            <h2>Strategic Timeline</h2>
-            <p>Analysts estimate China's indigenous 7nm capabilities will reach meaningful scale by 2027 — precisely aligning with PLA modernization targets.</p>
+            <p>In 1974, the United States and Saudi Arabia made a deal that changed the world. America would provide military protection and weapons to the Kingdom. In return, Saudi Arabia would price its oil exclusively in US dollars and invest its extra money in American Treasury bonds. This arrangement was not a treaty and did not go through Congress. It was a handshake between two governments that understood their exchange clearly. Other OPEC nations followed suit. Just like that, the dollar became the standard in global energy.</p>
+
+            <h2>Why This Matters</h2>
+            <p>Every country needed oil. Therefore, every country needed dollars. This meant every country had to hold dollars in reserve. As a result, America could print money, run deficits, and fund wars in a way no other country could — because the demand for its currency was guaranteed. This demand was driven not just by the strength of its economy but also by the price of crude oil.</p>
+
+            <h2>Before Saudi Arabia, There Was Iran</h2>
+            <p>In the decades before 1979, Iran under the Shah was one of America's key allies in the Middle East. The 1953 coup, led by the CIA and British intelligence, restored the Shah after Prime Minister Mosaddegh tried to nationalise Iranian oil. America was not protecting democracy; it was securing access to Iranian oil.</p>
+            <p>The 1979 revolution changed everything. Ayatollah Khomeini's government expelled the Americans, took hostages, and made confrontation with Washington central to its ideology. Over the past four decades, Iran has been mostly cut off from the dollar system. In this isolation, Iran did something most sanctioned countries do not do. It prepared.</p>
+
+            <h2>The Strait of Hormuz</h2>
+            <p>Twenty percent of the world's oil passes through this waterway, which is only 33km wide at its narrowest point. Iran sits on one side. For years, this was a theoretical issue. Last year, it became real. Iranian proxies and direct attacks brought the world closer to a closure of Hormuz than it had been in decades. Shipping costs soared. Insurance premiums for vessels in the Gulf became nearly unbearable.</p>
+            <p>The world got a glimpse of what Iran had been building quietly for twenty years: coordinated pressure, asymmetric capability, and a willingness to endure hardship for leverage.</p>
+
+            <h2>The New Leadership Problem</h2>
+            <p>Now Khamenei is dead. The next leader is not likely to seek diplomacy. Iran has seen America impose sanctions, assassinate its generals, sabotage its nuclear facilities, and support all its regional foes. The new leadership doesn't need to create anger. It has two decades worth already built up.</p>
+            <p>Trump's return to maximum pressure has not stabilised the situation — it made it worse. A ground invasion or direct attack on Iran won't end the conflict; it will spark a regional unraveling that the fragile global economy, weakened by AI speculation, rising debt, and post-pandemic issues, is not ready to handle.</p>
+
+            <h2>The Saudi Pivot</h2>
+            <p>Meanwhile, Saudi Arabia quietly allowed its petrodollar agreement with America to expire last year. There was no announcement. The deal simply lapsed. Riyadh is now selling oil to China in yuan. It is balancing its relationships, keeping one foot in Washington and one in Beijing.</p>
+
+            <h2>The Gold Signal</h2>
+            <p>Gold purchases by central banks reached record levels in 2022 and 2023. China, Russia, India, and several emerging economies are accumulating gold with unusual urgency. The reason is straightforward: when America froze Russia's dollar reserves after Ukraine, every government that was not a close American ally got the same message. Dollar reserves are not neutral — they are a weapon. Gold is not.</p>
+
+            <h2>The Slow Collapse</h2>
+            <p>The petrodollar is not collapsing tomorrow. The dollar still holds dominance. However, the foundations that guaranteed that dominance — the Saudi deal, Iranian compliance, and steady American naval presence in the Gulf — are slowly breaking apart. The system is not ending with a declaration. It is ending as most things do: slowly, then all at once.</p>
         `
-    }
+    },
 ];
 
 // ==========================================
