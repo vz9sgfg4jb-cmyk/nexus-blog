@@ -680,8 +680,22 @@ html, body {
     .dashboard-container { grid-template-columns: 1fr; overflow-y: auto; }
     .left-sidebar, .right-panel { height: auto; overflow: visible; }
     .center-panel { height: 800px; }
-    .post-viewer { padding: 2rem 1.5rem; }
+    .post-viewer { padding: 6rem 1.5rem 2rem; overflow-y: scroll; }
     #viewer-title { font-size: 1.8rem; }
     .dashboard-selectors { flex-direction: column; align-items: center; }
     html, body { overflow-y: auto; }
+    .close-btn {
+        position: fixed;
+        top: 1rem;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 9999;
+        background: #0d0d15;
+        border: 1px solid var(--primary);
+        color: var(--primary);
+        width: 90%;
+        text-align: center;
+        padding: 0.75rem;
+        font-size: 0.85rem;
+    }
 }
