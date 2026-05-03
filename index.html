@@ -1,0 +1,146 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS // PROTOCOL</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
+</head>
+<body>
+
+```
+<canvas id="bg-canvas"></canvas>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <div class="logo">NEXUS<span class="accent">//</span>PROTOCOL</div>
+    <div class="nav-center">
+        <span class="nav-time" id="nav-time">--:--:--</span>
+        <span class="nav-divider">|</span>
+        <span class="nav-label">UTC</span>
+    </div>
+    <div class="nav-status">
+        <span class="status-dot"></span> SYSTEM ONLINE
+    </div>
+</nav>
+
+<!-- LANDING OVERLAY -->
+<div id="landing-overlay" class="landing-overlay">
+    <div class="landing-content">
+        <div class="landing-tagline">INTELLIGENCE TERMINAL v2.0</div>
+        <h1 class="glitch" data-text="SELECT DATABASE">SELECT DATABASE</h1>
+        <p class="subtitle">Initialize your intelligence feed.</p>
+        <div class="dashboard-selectors">
+            <div class="selector-card finance" onclick="selectDashboard('finance')">
+                <div class="icon">📈</div>
+                <h3>FINANCE</h3>
+                <p>Markets • Crypto • Macro</p>
+                <div class="card-line"></div>
+            </div>
+            <div class="selector-card geo" onclick="selectDashboard('geopolitics')">
+                <div class="icon">🌍</div>
+                <h3>GEOPOLITICS</h3>
+                <p>State • Conflict • Policy</p>
+                <div class="card-line"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MAIN DASHBOARD -->
+<main class="dashboard-container hidden" id="main-dashboard">
+
+    <!-- LEFT SIDEBAR: Blog Navigation -->
+    <aside class="left-sidebar">
+        <div class="sidebar-header">
+            <button onclick="goHome()" class="back-btn">← EXIT</button>
+            <h2 id="dash-title">DATABASE</h2>
+        </div>
+        <div class="sidebar-info">
+            <div class="widget">
+                <h4>SYS STATUS</h4>
+                <div class="stat-bar"><div class="fill" style="width: 85%"></div></div>
+                <small>OPTIMAL</small>
+            </div>
+            <div class="widget disclaimer-box">
+                <h4>⚠ DISCLAIMER</h4>
+                <p>For informational purposes only. Not financial advice.</p>
+            </div>
+        </div>
+
+        <div class="feed-panel">
+            <div class="panel-header"><span class="blink">●</span> POSTS</div>
+            <div id="post-feed" class="post-feed"></div>
+        </div>
+    </aside>
+
+    <!-- CENTER: Map + News -->
+    <section class="center-panel">
+
+        <!-- CONFLICT MAP -->
+        <div class="map-section">
+            <div class="section-label"><span class="blink red-blink">●</span> LIVE CONFLICT MAP</div>
+            <div id="conflict-map"></div>
+            <div class="map-legend">
+                <span class="legend-dot red"></span> Active Conflict
+                <span class="legend-dot orange"></span> High Tension
+                <span class="legend-dot yellow"></span> Instability
+            </div>
+        </div>
+
+        <!-- NEWS FEEDS -->
+        <div class="news-section">
+            <div class="news-col">
+                <div class="news-header cnn-header"><span class="news-logo">CNN</span> LIVE FEED</div>
+                <div id="cnn-feed" class="news-feed">
+                    <div class="news-loading"><span class="blink">▌</span> FETCHING...</div>
+                </div>
+            </div>
+            <div class="news-col">
+                <div class="news-header alj-header"><span class="news-logo alj">AJ</span> LIVE FEED</div>
+                <div id="alj-feed" class="news-feed">
+                    <div class="news-loading"><span class="blink">▌</span> FETCHING...</div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- RIGHT PANEL: Stocks -->
+    <aside class="right-panel">
+        <div class="panel-header stocks-header">
+            <span class="blink">●</span> MARKET TERMINAL
+            <span class="market-time" id="market-time">LIVE</span>
+        </div>
+        <div id="stocks-container" class="stocks-container">
+            <!-- Stocks injected via JS -->
+        </div>
+    </aside>
+
+</main>
+
+<!-- SINGLE POST VIEWER -->
+<article id="post-viewer" class="post-viewer hidden">
+    <div class="viewer-content">
+        <button onclick="closePost()" class="close-btn">✕ CLOSE TRANSMISSION</button>
+        <div class="post-meta-row">
+            <span class="tag" id="viewer-tag">FINANCE</span>
+            <span class="date" id="viewer-date">2024.01.01</span>
+        </div>
+        <h1 id="viewer-title">Title</h1>
+        <div id="viewer-body" class="viewer-body"></div>
+    </div>
+</article>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+```
+
+</body>
+</html>
